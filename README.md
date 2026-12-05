@@ -2,6 +2,7 @@
 
 [![Hex.pm](https://img.shields.io/hexpm/v/sashite_hand.svg)](https://hex.pm/packages/sashite_hand)
 [![Docs](https://img.shields.io/badge/hex-docs-blue.svg)](https://hexdocs.pm/sashite_hand)
+[![CI](https://github.com/sashite/hand.ex/actions/workflows/elixir.yml/badge.svg?branch=main)](https://github.com/sashite/hand.ex/actions)
 [![License](https://img.shields.io/hexpm/l/sashite_hand.svg)](https://github.com/sashite/hand.ex/blob/main/LICENSE)
 
 > **HAND** (Hold And Notation Designator) implementation for Elixir.
@@ -17,7 +18,7 @@ Add `sashite_hand` to your list of dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:sashite_hand, "~> 1.0"}
+    {:sashite_hand, "~> 1.1"}
   ]
 end
 ```

@@ -1,32 +1,32 @@
 defmodule Sashite.Hand.MixProject do
   use Mix.Project
 
-  @version "1.0.0"
+  @version "1.1.0"
   @source_url "https://github.com/sashite/hand.ex"
 
   def project do
     [
       app: :sashite_hand,
       version: @version,
-      elixir: "~> 1.14",
+      elixir: "~> 1.16",
       start_permanent: Mix.env() == :prod,
       description: description(),
       package: package(),
       deps: deps(),
+      dialyzer: [plt_local_path: "priv/plts"],
       name: "Sashite.Hand",
       source_url: @source_url,
       homepage_url: "https://sashite.dev/specs/hand/",
       docs: [
         main: "readme",
-        extras: ["README.md", "LICENSE"]
+        source_ref: "v#{@version}",
+        extras: ["README.md", "CHANGELOG.md", "LICENSE"]
       ]
     ]
   end
 
   def application do
-    [
-      extra_applications: [:logger]
-    ]
+    []
   end
 
   defp deps do
@@ -47,7 +47,7 @@ defmodule Sashite.Hand.MixProject do
   defp package do
     [
       name: "sashite_hand",
-      files: ~w(lib .formatter.exs mix.exs README.md LICENSE),
+      files: ~w(lib .formatter.exs mix.exs README.md CHANGELOG.md LICENSE),
       licenses: ["Apache-2.0"],
       links: %{
         "GitHub" => @source_url,
